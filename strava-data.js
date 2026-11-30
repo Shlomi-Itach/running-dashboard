@@ -1,5 +1,23 @@
 window.STRAVA_DATA = [
   {
+    "id": 21178519604,
+    "name": "Morning Weight Training",
+    "type": "WeightTraining",
+    "date": "2026-11-30T06:10:58Z",
+    "distance": 0.0,
+    "moving_time": 3600,
+    "elapsed": 3600,
+    "avg_speed": 0.0,
+    "max_speed": 0.0,
+    "avg_hr": null,
+    "max_hr": null,
+    "elev_gain": 0,
+    "avg_cadence": null,
+    "suffer": null,
+    "calories": null,
+    "z": null
+  },
+  {
     "id": 21150122026,
     "name": "Morning Run",
     "type": "Run",
@@ -7404,4 +7422,4 @@ window.STRAVA_DATA = [
     "z": null
   }
 ];
-window.STRAVA_SYNCED_AT = '2026-11-30T10:03:50';
+window.STRAVA_SYNCED_AT = '2026-11-30T23:29:29';
