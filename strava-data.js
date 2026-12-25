@@ -7740,4 +7740,4 @@ window.STRAVA_DATA = [
     "z": null
   }
 ];
-window.STRAVA_SYNCED_AT = '2026-12-25T00:27:36';
+window.STRAVA_SYNCED_AT = '2026-12-25T06:42:14';
